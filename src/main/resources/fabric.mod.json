@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "webtrap",
+  "version": "1.0.0",
+  "name": "WebTrap",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.webtrap.WebTrapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
